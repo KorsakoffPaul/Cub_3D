@@ -1,0 +1,131 @@
+!_TAG_FILE_FORMAT	2	/extended format; --format=1 will not append ;" to lines/
+!_TAG_FILE_SORTED	1	/0=unsorted, 1=sorted, 2=foldcase/
+!_TAG_OUTPUT_EXCMD	mixed	/number, pattern, mixed, or combineV2/
+!_TAG_OUTPUT_FILESEP	slash	/slash or backslash/
+!_TAG_OUTPUT_MODE	u-ctags	/u-ctags or e-ctags/
+!_TAG_PATTERN_LENGTH_LIMIT	96	/0 for no limit/
+!_TAG_PROC_CWD	/mnt/nfs/homes/ajeannin/github/cub3d/srcs_bonus/	//
+!_TAG_PROGRAM_AUTHOR	Universal Ctags Team	//
+!_TAG_PROGRAM_NAME	Universal Ctags	/Derived from Exuberant Ctags/
+!_TAG_PROGRAM_URL	https://ctags.io/	/official site/
+!_TAG_PROGRAM_VERSION	5.9.0	//
+add_used	teleporteurs/build_string_teleporteurs.c	/^char	add_used(char *used, char c)$/;"	f	typeref:typename:char
+apply_telep	teleporteurs/teleporteurs.c	/^void	apply_telep(t_player *player, t_telep_info *telep, char c)$/;"	f	typeref:typename:void
+build_info_telep	teleporteurs/build_teleporteurs.c	/^t_telep_info	*build_info_telep(char *name, char **map)$/;"	f	typeref:typename:t_telep_info *
+build_list	parsing/get_textures.c	/^char	*build_list(const char *str)$/;"	f	typeref:typename:char *
+build_map_line	parsing/build_map.c	/^int	build_map_line(t_textures *map_info, int map_y, char *argv, t_game *game)$/;"	f	typeref:typename:int
+build_next_list	parsing/get_textures.c	/^int	build_next_list(char *str, t_game *game)$/;"	f	typeref:typename:int
+build_node_telep	teleporteurs/build_teleporteurs.c	/^void	build_node_telep(t_game *game, char x, char y)$/;"	f	typeref:typename:void
+build_struct_telep	teleporteurs/build_teleporteurs.c	/^t_telep	*build_struct_telep(char *name, char **map)$/;"	f	typeref:typename:t_telep *
+build_telep	teleporteurs/build_teleporteurs.c	/^int	build_telep(t_game *game)$/;"	f	typeref:typename:int
+build_telep_str	teleporteurs/build_string_teleporteurs.c	/^char	*build_telep_str(char *str)$/;"	f	typeref:typename:char *
+build_tex_tab	build_and_put_texture/init_textures.c	/^t_tex	*build_tex_tab(t_game *game, char *path_to_tex_dir, char dir_nm)$/;"	f	typeref:typename:t_tex *
+build_texture_list	parsing/get_textures.c	/^int	build_texture_list(char *str, t_game *game)$/;"	f	typeref:typename:int
+built_texture_path	build_and_put_texture/init_textures.c	/^char	*built_texture_path(char dir_nb, const char *map_name)$/;"	f	typeref:typename:char *
+can_access	parsing/parsing_map_utils.c	/^int	can_access(char **map, int dest_x, int dest_y)$/;"	f	typeref:typename:int
+ceiling_or_sky	mlx_loop/draw_sky_ceiling_floor.c	/^char	ceiling_or_sky(t_game *game, char c)$/;"	f	typeref:typename:char
+check_end_of_filename	parsing/parsing_textures.c	/^int	check_end_of_filename(char const *filename, const char *end)$/;"	f	typeref:typename:int
+check_if_telep	teleporteurs/teleporteurs.c	/^t_telep	*check_if_telep(t_game *game, char c)$/;"	f	typeref:typename:t_telep *
+check_point_e_s	parsing/parsing_map_utils.c	/^int	check_point_e_s(char **map, int x, int y, t_game *game)$/;"	f	typeref:typename:int
+check_point_n_w	parsing/parsing_map_utils.c	/^int	check_point_n_w(char **map, int x, int y, t_game *game)$/;"	f	typeref:typename:int
+col_intersections_test	maths/intersections.c	/^unsigned int	col_intersections_test(t_game *game,$/;"	f	typeref:typename:unsigned int
+collision_col	maths/collisions.c	/^int	collision_col(t_game *game, t_player *player, double angle)$/;"	f	typeref:typename:int
+collision_col_sphere	maths/sphere_player.c	/^int	collision_col_sphere(t_game *game, t_player *player, double angle)$/;"	f	typeref:typename:int
+collision_line	maths/collisions.c	/^int	collision_line(t_game *game, t_player *player, double angle)$/;"	f	typeref:typename:int
+collision_line_sphere	maths/sphere_player.c	/^int	collision_line_sphere(t_game *game, t_player *player, double angle)$/;"	f	typeref:typename:int
+collision_wall	maths/collisions.c	/^int	collision_wall(t_game *game, double x, double y)$/;"	f	typeref:typename:int
+collision_wall_sphere	maths/sphere_player.c	/^int	collision_wall_sphere(t_game *game, double x, double y)$/;"	f	typeref:typename:int
+create_col_norme	mlx_loop/image.c	/^void	create_col_norme(t_game *game, int projected, unsigned int value, int x)$/;"	f	typeref:typename:void
+create_col_test	mlx_loop/image.c	/^void	create_col_test(t_game *game, unsigned int value, int x)$/;"	f	typeref:typename:void
+define_axe	maths/get_max_dist.c	/^char	define_axe(double orientation)$/;"	f	typeref:typename:char
+define_move	maths/get_max_dist.c	/^int	define_move(double orientation)$/;"	f	typeref:typename:int
+double_modulo	maths/calc_image.c	/^double	double_modulo(double value, double modulo)$/;"	f	typeref:typename:double
+dtor	maths/small_usefull_calcs.c	/^double	dtor(double degrees)$/;"	f	typeref:typename:double
+find_face	maths/intersections.c	/^int	find_face(t_game *game, double angle)$/;"	f	typeref:typename:int
+free_game	main_core/main.c	/^void	free_game(t_game *game, t_textures *map_info)$/;"	f	typeref:typename:void
+free_init	init_game/init_game.c	/^int	free_init(t_game *game)$/;"	f	typeref:typename:int
+free_tab	parsing/map_utils.c	/^void	free_tab(char **map)$/;"	f	typeref:typename:void
+free_telep	build_and_put_texture/put_textures.c	/^void	free_telep(t_game *game)$/;"	f	typeref:typename:void
+free_tex	build_and_put_texture/put_textures.c	/^void	free_tex(t_game *game)$/;"	f	typeref:typename:void
+free_textures	parsing/get_textures.c	/^void	free_textures(t_game *game)$/;"	f	typeref:typename:void
+from_dist_to_projected	maths/corrections.c	/^int	from_dist_to_projected(t_game *game, double angle,$/;"	f	typeref:typename:int
+ft_dist	maths/small_usefull_calcs.c	/^double	ft_dist(double x1, double y1, double x2, double y2)$/;"	f	typeref:typename:double
+ft_fps	mlx_loop/image.c	/^void	ft_fps(t_game *game)$/;"	f	typeref:typename:void
+ft_is_running	mlx_loop/moove.c	/^void	ft_is_running(t_player *player, int key_run, int key_fast)$/;"	f	typeref:typename:void
+ft_moove	mlx_loop/moove.c	/^void	ft_moove(t_player *player, t_game *game)$/;"	f	typeref:typename:void
+ft_moove_pos	mlx_loop/moove.c	/^void	ft_moove_pos(int key_x, int key_y, t_game *game)$/;"	f	typeref:typename:void
+ft_moove_view	mlx_loop/moove.c	/^void	ft_moove_view(t_player *player, int key_x, int key_y)$/;"	f	typeref:typename:void
+ft_open	parsing/build_map_utils.c	/^int	ft_open(int *fd, char *path)$/;"	f	typeref:typename:int
+ft_strdupto_n	parsing/map_utils.c	/^char	*ft_strdupto_n(char *str, char c)$/;"	f	typeref:typename:char *
+ft_telep	teleporteurs/teleporteurs.c	/^void	ft_telep(t_game *game, t_player *player)$/;"	f	typeref:typename:void
+get_ipx	maths/tler.c	/^double	get_ipx(t_player *p, double i_py, double angle)$/;"	f	typeref:typename:double
+get_ipx_sphere	maths/norme_sphere.c	/^double	get_ipx_sphere(t_player *p, double i_py, double angle)$/;"	f	typeref:typename:double
+get_ipy	maths/tler.c	/^double	get_ipy(t_player *p, double i_px, double angle)$/;"	f	typeref:typename:double
+get_ipy_sphere	maths/norme_sphere.c	/^double	get_ipy_sphere(t_player *p, double i_px, double angle)$/;"	f	typeref:typename:double
+get_map_y	parsing/build_map.c	/^int	get_map_y(t_textures *map_info, char *map_path, t_game *game)$/;"	f	typeref:typename:int
+get_sky	mlx_loop/draw_sky_ceiling_floor.c	/^unsigned int	get_sky(t_game *game, int x, int y, char texture)$/;"	f	typeref:typename:unsigned int
+get_texture_fsc	mlx_loop/draw_sky_ceiling_floor.c	/^unsigned int	get_texture_fsc(t_game *game, char *text, int texture)$/;"	f	typeref:typename:unsigned int
+get_texture_pixel	build_and_put_texture/put_textures.c	/^int	get_texture_pixel(int projected, unsigned int value, t_game *game, int i)$/;"	f	typeref:typename:int
+get_value	maths/small_usefull_calcs.c	/^int	get_value(unsigned int value, const char *flag)$/;"	f	typeref:typename:int
+get_xi	maths/tler.c	/^double	get_xi(double angle)$/;"	f	typeref:typename:double
+get_yi	maths/tler.c	/^double	get_yi(double angle)$/;"	f	typeref:typename:double
+go_to_map	parsing/build_map.c	/^char	*go_to_map(int fd, t_game *game, int flag)$/;"	f	typeref:typename:char *
+great_mighty_init_tex	build_and_put_texture/init_textures.c	/^int	great_mighty_init_tex(t_game *game)$/;"	f	typeref:typename:int
+handle_close	mlx_loop/mlx_hook.c	/^int	handle_close(t_game *game)$/;"	f	typeref:typename:int
+handle_keypress_test	mlx_loop/mlx_hook.c	/^int	handle_keypress_test(int keycode, t_game *game)$/;"	f	typeref:typename:int
+handle_keyrelease	mlx_loop/mlx_hook.c	/^int	handle_keyrelease(int keycode, t_game *game)$/;"	f	typeref:typename:int
+help_build_telep_str	teleporteurs/build_string_teleporteurs.c	/^int	help_build_telep_str(char *str, char *result, char *used, int *flag)$/;"	f	typeref:typename:int
+how_much_c_in_str	parsing/get_textures.c	/^int	how_much_c_in_str(char c, const char *str)$/;"	f	typeref:typename:int
+init_floor_ceiling_wall	parsing/parsing_map.c	/^void	init_floor_ceiling_wall(t_game *game)$/;"	f	typeref:typename:void
+init_game	init_game/init_game.c	/^int	init_game(t_game *game, t_textures *textures)$/;"	f	typeref:typename:int
+init_grid	init_game/init_engine.c	/^t_grid	*init_grid(t_game *game)$/;"	f	typeref:typename:t_grid *
+init_map	parsing/build_map_utils.c	/^int	init_map(int *i, int *fd, int *player, char *argv)$/;"	f	typeref:typename:int
+init_player	init_game/init_engine.c	/^t_player	*init_player(t_game *game)$/;"	f	typeref:typename:t_player *
+init_tex_help	build_and_put_texture/init_textures.c	/^int	init_tex_help(t_tex **tex, t_tex **first, char *path_to_tex_dir)$/;"	f	typeref:typename:int
+intersection_found_test	maths/intersections.c	/^unsigned int	intersection_found_test(double angle, t_game *game,$/;"	f	typeref:typename:unsigned int
+is_floor	maths/is_something.c	/^int	is_floor(t_game *game, char c)$/;"	f	typeref:typename:int
+is_in_list	parsing/parsing_map_utils.c	/^int	is_in_list(const char c, const char *list)$/;"	f	typeref:typename:int
+is_in_map_and_floor	teleporteurs/help_build_teleporteurs.c	/^int	is_in_map_and_floor(char **map, char *floor, char c)$/;"	f	typeref:typename:int
+is_inside	parsing/map_utils.c	/^int	is_inside(char c, t_game *game)$/;"	f	typeref:typename:int
+is_map_closed	parsing/parsing_map.c	/^int	is_map_closed(char **map, int map_y, t_game *game)$/;"	f	typeref:typename:int
+is_player_in_line	parsing/build_map.c	/^int	is_player_in_line(char *str, t_textures *map_info, int y, t_game *game)$/;"	f	typeref:typename:int
+itod	maths/calc_image.c	/^double	itod(double i, int p_d)$/;"	f	typeref:typename:double
+lines_intersections_test	maths/intersections.c	/^unsigned int	lines_intersections_test(t_game *game,$/;"	f	typeref:typename:unsigned int
+main	main_core/main.c	/^int	main(int argc, char **argv)$/;"	f	typeref:typename:int
+make_move_x	maths/get_max_dist.c	/^void	make_move_x(t_game *game, int move, int x, int y)$/;"	f	typeref:typename:void
+make_move_y	maths/get_max_dist.c	/^void	make_move_y(t_game *game, int move, int x, int y)$/;"	f	typeref:typename:void
+map_parser	parsing/parsing_map.c	/^int	map_parser(char *argv, t_textures *map_info, t_game *game)$/;"	f	typeref:typename:int
+map_started	parsing/build_map_utils.c	/^int	map_started(char *str, t_game *game)$/;"	f	typeref:typename:int
+max_dist	maths/get_max_dist.c	/^void	max_dist(t_game *game)$/;"	f	typeref:typename:void
+move_player	maths/collisions.c	/^void	move_player(double angle, int dist, t_player *player)$/;"	f	typeref:typename:void
+my_mlx_pixel_put	mlx_loop/image.c	/^void	my_mlx_pixel_put(t_game *game, int x, int y, int color)$/;"	f	typeref:typename:void
+player_move_collide	maths/collisions.c	/^void	player_move_collide(t_game *game, double angle)$/;"	f	typeref:typename:void
+player_sphere	maths/sphere_player.c	/^int	player_sphere(t_game *game)$/;"	f	typeref:typename:int
+pos_in_map	teleporteurs/help_build_teleporteurs.c	/^int	pos_in_map(char **map, char c, char flag_xy)$/;"	f	typeref:typename:int
+print_debbug_values	main_core/main.c	/^void	print_debbug_values(t_grid *grid)$/;"	f	typeref:typename:void
+print_tab	parsing/debogue_map.c	/^void	print_tab(char **tab)$/;"	f	typeref:typename:void
+print_textures	parsing/debogue_map.c	/^void	print_textures(t_textures *texture)$/;"	f	typeref:typename:void
+proj_plan_col_test	maths/intersections.c	/^unsigned int	proj_plan_col_test(t_game *game, double angle)$/;"	f	typeref:typename:unsigned int
+proj_plan_image	maths/calc_image.c	/^unsigned int	*proj_plan_image(t_game *game, t_grid *grid)$/;"	f	typeref:typename:unsigned int *
+proj_plan_image_norme	maths/calc_image.c	/^double	proj_plan_image_norme(int i, double orientation, t_game *game)$/;"	f	typeref:typename:double
+proj_plan_image_test	maths/calc_image.c	/^unsigned int	*proj_plan_image_test(t_game *game, double orientation)$/;"	f	typeref:typename:unsigned int *
+quick_free	init_game/init_game.c	/^int	quick_free(t_game *game)$/;"	f	typeref:typename:int
+quit_w_message	parsing/map_utils.c	/^void	quit_w_message(char *str)$/;"	f	typeref:typename:void
+render	mlx_loop/image.c	/^int	render(t_game *game)$/;"	f	typeref:typename:int
+render_ceiling_sky	mlx_loop/draw_sky_ceiling_floor.c	/^void	render_ceiling_sky(t_game *game, int x, int y)$/;"	f	typeref:typename:void
+render_floor	mlx_loop/draw_sky_ceiling_floor.c	/^void	render_floor(t_game *game, int x, int y)$/;"	f	typeref:typename:void
+rtod	maths/small_usefull_calcs.c	/^double	rtod(double radian)$/;"	f	typeref:typename:double
+set_init_game	init_game/init_game.c	/^void	set_init_game(t_game *game)$/;"	f	typeref:typename:void
+set_null_map	parsing/build_map_utils.c	/^void	set_null_map(t_textures *map_info)$/;"	f	typeref:typename:void
+set_player	parsing/build_map_utils.c	/^void	set_player(t_textures *map_info, int x, int y, char p)$/;"	f	typeref:typename:void
+set_value1	maths/norme_intersections.c	/^void	set_value1(double *xi, double *yi, double angle, int flag)$/;"	f	typeref:typename:void
+set_value2col	maths/norme_intersections.c	/^void	set_value2col(double *i_py, double *i_px,$/;"	f	typeref:typename:void
+set_value2col_sphere	maths/norme_sphere.c	/^void	set_value2col_sphere(double *i_py, double *i_px,$/;"	f	typeref:typename:void
+set_value2lines	maths/norme_intersections.c	/^void	set_value2lines(double *i_py, double *i_px,$/;"	f	typeref:typename:void
+set_value2lines_sphere	maths/norme_sphere.c	/^void	set_value2lines_sphere(double *i_py, double *i_px,$/;"	f	typeref:typename:void
+try_get_texture	maths/corrections.c	/^char	try_get_texture(char **map, int yt, int xt)$/;"	f	typeref:typename:char
+update_ipx	maths/norme_intersections.c	/^void	update_ipx(double *ipx, double xi, double angle)$/;"	f	typeref:typename:void
+update_ipy	maths/norme_intersections.c	/^void	update_ipy(double *ipy, double yi, double angle)$/;"	f	typeref:typename:void
+w_f_c_set	parsing/build_map.c	/^int	w_f_c_set(t_game *game)$/;"	f	typeref:typename:int
+wrong_start	main_core/main.c	/^void	wrong_start(t_textures *map_info, t_game *game)$/;"	f	typeref:typename:void
+xpm_to_image	build_and_put_texture/init_textures.c	/^t_image	xpm_to_image(t_game *game, char *path)$/;"	f	typeref:typename:t_image
